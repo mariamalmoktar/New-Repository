@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الموقع الرسمي للشيخ أشرف عبد الرحيم</title>
+
+<style>
+    /* تنسيق الصورة الشخصية لتبدو كشارة متداخلة */
+    .main-img {
+        display: block;    /* لجعل الصورة في سطر مستقل */
+        width: 150px;       /* حجم أصغر يناسب شريط الـ header */
+        height: 150px;      /* لجعلها مربعة تماماً */
+        border-radius: 50%; /* جعلها دائرية بالكامل لتبدو كشارة */
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* ظل أكثر وضوحاً */
+        border: 5px solid rgba(255, 255, 255, 0.7); /* إطار أبيض ناعم */
+        
+        /* التموضع المطلق لدمج الصورة وتداخلها */
+        position: absolute; /* تموضع مطلق بالنسبة لـ header */
+        left: -30px;        /* تداخل خارجياً من اليسار */
+        bottom: -50px;      /* تداخل سفلي مع قسم المحتوى */
+        z-index: 10;        /* لضمان ظهورها فوق شريط التمرير */
+    }
+
+    /* تنسيق شريط الـ header مع الزخرفة الإسلامية */
+    header {
+        background-color: #0b3d2e; /* اللون الأساسي الأخضر الداكن */
+        background-image: url('islamic-pattern.png'); /* رابط صورة الزخرفة */
+        background-repeat: repeat; /* تكرار النمط الزخرفي */
+        background-opacity: 0.1; /* تقليل وضوح النمط ليكون خلفية ناعمة */
+        color: white;
+        text-align: center;
+        padding: 60px 40px; /* زيادة التباعد للأعلى والأسفل */
+        position: relative; /* ضروري لتموضع الصورة المطلق */
+        overflow: visible; /* للسماح بتداخل الصورة خارجياً */
+    }
+
+    /* تنسيق قسم المحتوى لجعل التداخل أكثر وضوحاً */
+    section {
+        padding: 30px;
+        margin: -30px auto 20px auto; /* هامش سلبي لتقريب قسم النبذة */
+        max-width: 800px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        position: relative; /* لجعل التداخل مع الصورة أكثر وضوحاً */
+        z-index: 5;         /* لضمان ظهور قسم النبذة خلف الصورة */
+    }
+
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif; /* خط أوضح للقراءة */
+        margin: 0;
+        direction: rtl;
+        background: #f4f4f4;
+        line-height: 1.6; /* مسافة مريحة بين الأسطر */
+    }
+
+    h1, h2, h3 {
+        color: #0b3d2e;
+        border-bottom: 2px solid #0b3d2e;
+        padding-bottom: 5px;
+        display: inline-block;
+    }
+
+    h1 {
+        border-bottom: none; /* إزالة الخط لـ h1 في header */
+        color: white;
+    }
+
+    header h1, header p {
+        position: relative; /* لضمان ظهورها فوق خلفية النمط الزخرفي */
+        z-index: 10;       /* */
+    }
+
+    button {
+        background: #0b3d2e;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #145a44; /* تغيير اللون عند مرور الماوس */
+    }
+
+    footer {
+        background: #0b3d2e;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="my-photo.jpg" alt="فضيلة الشيخ أشرف عبد الرحيم" class="main-img">
+
+    <h1>الموقع الرسمي للشيخ / أشرف عبد الرحيم</h1>
+    <p>دروس ومحاضرات إسلامية</p>
+</header>
+
+<section>
+    <h2>🕌 نبذة عن فضيلة الشيخ</h2>
+    <p>
+    بسم الله الرحمن الرحيم<br>
+    الحمد لله رب العالمين، والصلاة والسلام على سيدنا محمد ﷺ، خاتم الأنبياء والمرسلين، وعلى آله وصحبه أجمعين.
+    <br><br>
+    مرحبًا بكم في الموقع الرسمي للدكتور / فضيلة الشيخ أشرف عبد الرحيم، والذي أُنشئ ليكون منصة موثوقة لنشر العلم الشرعي الصحيح، وتقديم الفتاوى والإرشاد الديني وفق منهج وسطي قائم على كتاب الله وسنة رسوله ﷺ بفهم العلماء المعتبرين.
+    </p>
+
+    <h3>🎯 رسالة الموقع</h3>
+    <p>يهدف هذا الموقع إلى:</p>
+    <ul>
+        <li>نشر الوعي الديني الصحيح</li>
+        <li>تصحيح المفاهيم الشرعية</li>
+        <li>الإجابة عن تساؤلات المسلمين</li>
+        <li>تقديم الدروس والمحاضرات والمقالات الإسلامية</li>
+        <li>الإسهام في بناء الفرد والمجتمع على القيم الأخلاقية والإيمانية</li>
+    </ul>
+
+    <h4>👤 التعريف بالشيخ</h4>
+    <p>الدكتور / فضيلة الشيخ أشرف عبد الرحيم هو داعية وباحث في العلوم الشرعية، حاصل على درجة الدكتوراه في الإعلام، وله سنوات من الخبرة في مجال الدعوة والتعليم والإرشاد الديني، وشارك في العديد من الدروس العلمية والبرامج الدعوية.</p>
+
+    <h5>⚠️ تنويه هام</h5>
+    <p>نؤكد أن هذا الموقع هو الموقع الرسمي والوحيد للدكتور / فضيلة الشيخ أشرف عبد الرحيم على شبكة الإنترنت، وكل ما يُنشر عبره يمثل الرأي الرسمي المعتمد له.</p>
+
+    <h6>🤲 دعاء</h6>
+    <p>نسأل الله أن يجعل هذا العمل خالصًا لوجهه الكريم، وأن ينفع به المسلمين، وأن يجعله سببًا في نشر الخير والهداية.</p>
+</section>
+
+<section style="text-align: center; margin-top: 20px;"> <h2>المحاضرات</h2>
+    <p>للاستماع إلى جميع المحاضرات عبر تيلجرام</p>
+    <button onclick="window.location.href='https://t.me/USERNAME'">
+        الدخول إلى القناة
+    </button>
+</section>
+
+<section style="text-align: center; margin-top: 20px;"> <h2>للتواصل</h2>
+    <p dir="ltr">📞 0106230156</p>
+</section>
+
+<footer>
+    <p>© جميع الحقوق محفوظة - 2026</p>
+</footer>
+
+</body>
+</html>
